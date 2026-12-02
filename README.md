@@ -39,6 +39,6 @@ An end-to-end credit risk analytics and predictive modeling project analyzing **
 ```text
 ├── sql/              # PostgreSQL audit, cleaning & feature engineering scripts
 ├── notebooks/        # Python & R exploratory analysis, modeling & SHAP notebooks
-├── outputs/          # Final test-set scoring table (champion_model_pd_table_final.csv)
-├── visualisations/   # Charts and Power BI dashboard files
+├── outputs/          # Final test-set scoring table (champion_model_pd_table_final.csv) #haven't done
+├── visualisations/   # Charts and Power BI dashboard files #haven't done
 └── README.md
